@@ -10,7 +10,7 @@ returns **all** available **lists**
 ```
 
 
-### Response
+### Example Response
 ```json
 {
   "header": {
@@ -38,7 +38,7 @@ Available languages
 * en = English
 * es = Spanish
 
-### Response
+### Example Response
 ```json
 {
   "header": {
@@ -62,7 +62,7 @@ returns **vocabulary** for **specific list**
 ```
 You can find the _id_list_ as _id_ in the response of _/get/lists_
 
-### Response
+### Example Response
 ```json
 {
   "header": {
@@ -77,5 +77,71 @@ You can find the _id_list_ as _id_ in the response of _/get/lists_
       "lang1": "Wort"
     }
   ]
+}
+```
+
+## /add/word
+adds **new word** to **dictionary**
+### Request URL
+```url
+/add/word?lang1=_language_&word1=_word_&lang2=_language_&word2=_word_
+```
+
+
+### Example Response
+```json
+{
+  "header": {
+    "word1": "Polizei",
+    "word2": "policía",
+    "lang2": "es",
+    "id_dictionary": 21,
+    "lang1": "de",
+    "status": 200
+  }
+}
+```
+
+## /add/list
+creates **new list**
+### Request URL
+```url
+/add/list?title=wiki&lang1=de&lang2=es
+```
+
+
+### Example Response
+```json
+{
+  "header": {
+    "list_id": 9,
+    "lang2": "es",
+    "lang1": "de",
+    "title": "wiki",
+    "status": 200
+  }
+}
+```
+
+## /add/list
+creates **new list**
+### Request URL
+```url
+/add/content?list=_id_list_&words=15,9,...
+```
+_words_ parameter is one or multiple _id_dictionary_ seperated by commas
+
+### Example Response
+```json
+{
+  "header": {
+    "added": [
+      "15",
+      "9",
+      "8",
+      "7"
+    ],
+    "status": 200
+  }
 }
 ```
