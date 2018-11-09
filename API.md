@@ -123,8 +123,8 @@ creates **new list**
 }
 ```
 
-## /add/list
-creates **new list**
+## /add/content
+fills list with vocabulary
 ### Request URL
 ```url
 /add/content?list=_id_list_&words=15,9,...
